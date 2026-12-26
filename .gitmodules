@@ -1,7 +1,3 @@
-[submodule "docs/players_manual"]
-	path = docs/players_manual
-	url = https://github.com/ctm/mb2-doc
-	branch = gh-pages
 [submodule "docs/yld"]
 	path = docs/yld
 	url = https://github.com/ctm/yld
