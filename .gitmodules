@@ -1,4 +1,0 @@
-[submodule "docs/yld"]
-	path = docs/yld
-	url = https://github.com/ctm/yld
-	branch = gh-pages
